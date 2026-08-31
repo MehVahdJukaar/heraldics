@@ -15,8 +15,8 @@ public class TabardHorseArmorModel extends HorseModel {
 
     public static final int TEXTURE_SIZE = 64;
     private static final int TABARD_HEIGHT = 14;
-    //body mail sits at 0.05, a hair above it reads as flush without coplanar flicker
-    private static final CubeDeformation TABARD_GROW = new CubeDeformation(0.1f);
+    //slightly enlarged
+    private static final CubeDeformation TABARD_GROW = new CubeDeformation(0.25f);
 
     public TabardHorseArmorModel(ModelPart root) {
         super(root);
