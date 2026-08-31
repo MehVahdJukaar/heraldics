@@ -27,7 +27,9 @@ public class EquipmentLayerRendererMixin {
                                                     SubmitNodeCollector collector, int lightCoords,
                                                     Identifier playerTextureOverride, int outlineColor, int order,
                                                     CallbackInfo ci) {
-        if (stack.is(HeraldicsMod.TABARD_CHESTPLATE.get())) {
+        boolean isArmorPass = layerType == EquipmentClientInfo.LayerType.HUMANOID
+                || layerType == EquipmentClientInfo.LayerType.HUMANOID_BABY;
+        if (isArmorPass && stack.is(HeraldicsMod.TABARD_CHESTPLATE.get())) {
             TabardArmorRenderer.submitPatterns(poseStack, collector, lightCoords, stack, model, state, outlineColor);
         }
     }
